@@ -1,0 +1,11 @@
+{
+  "labels": ["Jan", "Feb", "Mar"],
+  "columns": ["Energy (MWh)", "Water (m³)", "Carbon Emissions (tCO2e)", "Safety Incidents", "Compliance Score (%)"],
+  "data": {
+    "Energy (MWh)":             [120, 140, 130],
+    "Water (m³)":               [350, 320, 300],
+    "Carbon Emissions (tCO2e)": [80,  75,  60],
+    "Safety Incidents":         [2,   1,   0],
+    "Compliance Score (%)":     [88,  90,  93]
+  }
+}
